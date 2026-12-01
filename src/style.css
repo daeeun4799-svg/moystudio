@@ -274,3 +274,95 @@
     transparent
   );
 }
+
+/* ========== 카카오톡 상담 고정 버튼 ==========
+   PC(768px 이상): 우측 하단 동그란 아이콘 / 모바일: 화면 하단 전체 너비 '상담하기' 바 */
+.kakao-float {
+  position: fixed;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #fee500;
+  color: #191919;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.kakao-float svg {
+  width: 28px;
+  height: 28px;
+  flex: none;
+}
+
+.kakao-float__text {
+  display: none;
+}
+
+.kakao-float__tip {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  background: #1a1a1a;
+  color: #f5f5f5;
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.5rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+@media (min-width: 768px) {
+  .kakao-float {
+    right: 24px;
+    bottom: 24px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+  }
+
+  .kakao-float:hover,
+  .kakao-float:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  }
+
+  .kakao-float:hover .kakao-float__tip,
+  .kakao-float:focus-visible .kakao-float__tip {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  .kakao-float {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 56px;
+    border-radius: 0;
+    font-size: 1rem;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.3);
+  }
+
+  .kakao-float__tip {
+    display: none;
+  }
+
+  .kakao-float__text {
+    display: inline;
+  }
+
+  /* 고정 바에 본문 맨 아래(푸터)가 가려지지 않도록 여백 확보 */
+  body {
+    padding-bottom: 56px;
+  }
+}

@@ -30,6 +30,12 @@
       <video:player_loc>https://www.youtube.com/embed/DQaSyKsdwAQ</video:player_loc>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WWZEWkboHY4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>지자체 강연행사 스케치</video:title>
+      <video:description>경남 창원에서 스타트업 대표들을 대상으로 열린 BRIDGE DAY 강연 행사의 현장을 담은 스케치 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WWZEWkboHY4</video:player_loc>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/zyn1rmQRnkE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>인포그래픽 결과 보고서 영상</video:title>
       <video:description>1년간 조사한 모니터링 결과를 인포그래픽으로 수치화하고, 아나운서 캐릭터와 나레이션이 보고하듯 전달하는 지자체 보고서 영상</video:description>

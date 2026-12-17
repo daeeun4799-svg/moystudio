@@ -40,6 +40,13 @@ export const categories = [
         id: "DQaSyKsdwAQ",
         url: "https://youtu.be/DQaSyKsdwAQ",
       },
+      {
+        title: "지자체 강연행사 스케치",
+        description:
+          "경남 창원에서 스타트업 대표들을 대상으로 열린 BRIDGE DAY 강연 행사의 현장을 담은 스케치 영상",
+        id: "WWZEWkboHY4",
+        url: "https://youtu.be/WWZEWkboHY4",
+      },
     ],
   },
   {

@@ -105,8 +105,8 @@ export const categories = [
         title: "PSG 워치파티 스케치 숏폼",
         description:
           "PSG의 SNS 계정 업로드용으로 제작한, 워치파티 현장을 빠른 호흡으로 담은 숏폼 스케치 영상",
-        id: "z9iNh-SBCbY",
-        url: "https://youtu.be/z9iNh-SBCbY",
+        id: "F4b9rMihZ1E",
+        url: "https://youtube.com/shorts/F4b9rMihZ1E",
         isShort: true,
       },
       {

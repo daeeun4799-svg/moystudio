@@ -36,6 +36,12 @@
       <video:player_loc>https://www.youtube.com/embed/6jA_p1YEHyw</video:player_loc>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/T8WYVkdbbIw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>청소년 캠프 스케치</video:title>
+      <video:description>청소년 캠프의 활동과 참가자들의 모습을 담은 스케치 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/T8WYVkdbbIw</video:player_loc>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/zyn1rmQRnkE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>인포그래픽 결과 보고서 영상</video:title>
       <video:description>모니터링 결과를 인포그래픽으로 전달하는 지자체 보고서 영상</video:description>
@@ -52,12 +58,6 @@
       <video:title>청소년 행사 스케치</video:title>
       <video:description>청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상</video:description>
       <video:player_loc>https://www.youtube.com/embed/ivadLUMhA-Q</video:player_loc>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/T8WYVkdbbIw/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>청소년 캠프 스케치</video:title>
-      <video:description>청소년 캠프의 활동과 참가자들의 모습을 담은 스케치 영상</video:description>
-      <video:player_loc>https://www.youtube.com/embed/T8WYVkdbbIw</video:player_loc>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/0wE6woyyvS4/hqdefault.jpg</video:thumbnail_loc>

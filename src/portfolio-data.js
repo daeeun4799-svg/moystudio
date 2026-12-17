@@ -46,6 +46,12 @@ export const categories = [
         id: "6jA_p1YEHyw",
         url: "https://youtu.be/6jA_p1YEHyw",
       },
+      {
+        title: "청소년 캠프 스케치",
+        description: "청소년 캠프의 활동과 참가자들의 모습을 담은 스케치 영상",
+        id: "T8WYVkdbbIw",
+        url: "https://youtu.be/T8WYVkdbbIw",
+      },
     ],
   },
   {
@@ -72,12 +78,6 @@ export const categories = [
         description: "청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상",
         id: "ivadLUMhA-Q",
         url: "https://www.youtube.com/watch?v=ivadLUMhA-Q",
-      },
-      {
-        title: "청소년 캠프 스케치",
-        description: "청소년 캠프의 활동과 참가자들의 모습을 담은 스케치 영상",
-        id: "T8WYVkdbbIw",
-        url: "https://youtu.be/T8WYVkdbbIw",
       },
       {
         title: "사업 설명회",

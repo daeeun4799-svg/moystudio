@@ -62,6 +62,12 @@ export const categories = [
         url: "https://youtu.be/zyn1rmQRnkE",
       },
       {
+        title: "지자체 연간성과보고 영상",
+        description: "경남 밀양 종합사회복지관 2026년 연간성과보고 영상",
+        id: "qUYmol_roMs",
+        url: "https://youtu.be/qUYmol_roMs",
+      },
+      {
         title: "청소년 행사 스케치",
         description: "청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상",
         id: "ivadLUMhA-Q",

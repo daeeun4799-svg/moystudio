@@ -54,28 +54,16 @@
       <video:player_loc>https://www.youtube.com/embed/qUYmol_roMs</video:player_loc>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/ivadLUMhA-Q/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>청소년 행사 스케치</video:title>
-      <video:description>청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상</video:description>
-      <video:player_loc>https://www.youtube.com/embed/ivadLUMhA-Q</video:player_loc>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/0wE6woyyvS4/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>사업 설명회</video:title>
-      <video:description>사업 내용을 한눈에 전달하도록 정리한 설명회 영상</video:description>
-      <video:player_loc>https://www.youtube.com/embed/0wE6woyyvS4</video:player_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5B-F_3o92oE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>연말 시상식 오프닝 영상</video:title>
+      <video:description>경남 창원 ACE 경진대회 시상식의 막을 여는 오프닝 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5B-F_3o92oE</video:player_loc>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/-j5yMrzFJfc/hqdefault.jpg</video:thumbnail_loc>
       <video:title>축사 영상</video:title>
       <video:description>행사나 기념식에 전하는 축사 영상</video:description>
       <video:player_loc>https://www.youtube.com/embed/-j5yMrzFJfc</video:player_loc>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/5B-F_3o92oE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>연말 시상식 오프닝 영상</video:title>
-      <video:description>경남 창원 ACE 경진대회 시상식의 막을 여는 오프닝 영상</video:description>
-      <video:player_loc>https://www.youtube.com/embed/5B-F_3o92oE</video:player_loc>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Bva0orqLZlQ/hqdefault.jpg</video:thumbnail_loc>

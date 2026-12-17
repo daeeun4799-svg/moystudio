@@ -58,8 +58,7 @@ export const categories = [
     videos: [
       {
         title: "인포그래픽 결과 보고서 영상",
-        description:
-          "1년간 조사한 모니터링 결과를 인포그래픽으로 수치화하고, 아나운서 캐릭터와 나레이션이 보고하듯 전달하는 지자체 보고서 영상",
+        description: "모니터링 결과를 인포그래픽으로 전달하는 지자체 보고서 영상",
         id: "zyn1rmQRnkE",
         url: "https://youtu.be/zyn1rmQRnkE",
       },
@@ -88,9 +87,8 @@ export const categories = [
         url: "https://www.youtube.com/watch?v=-j5yMrzFJfc",
       },
       {
-        title: "지자체 연말 시상식 오프닝 영상",
-        description:
-          "경남 창원에서 열린 ACE 경진대회 시상식의 시작을 알리는 오프닝 영상",
+        title: "연말 시상식 오프닝 영상",
+        description: "경남 창원 ACE 경진대회 시상식의 막을 여는 오프닝 영상",
         id: "5B-F_3o92oE",
         url: "https://youtu.be/5B-F_3o92oE",
       },

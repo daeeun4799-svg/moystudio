@@ -49,8 +49,8 @@ export const categories = [
       {
         title: "청소년 캠프 스케치",
         description: "청소년 캠프의 활동과 참가자들의 모습을 담은 스케치 영상",
-        id: "T8WYVkdbbIw",
-        url: "https://youtu.be/T8WYVkdbbIw",
+        id: "sPq8Tjmvzk4",
+        url: "https://youtu.be/sPq8Tjmvzk4",
       },
     ],
   },

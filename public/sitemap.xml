@@ -60,12 +60,6 @@
       <video:player_loc>https://www.youtube.com/embed/5B-F_3o92oE</video:player_loc>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/-j5yMrzFJfc/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>축사 영상</video:title>
-      <video:description>행사나 기념식에 전하는 축사 영상</video:description>
-      <video:player_loc>https://www.youtube.com/embed/-j5yMrzFJfc</video:player_loc>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Bva0orqLZlQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>스포츠 행사 스케치 (쇼츠)</video:title>
       <video:description>스포츠 행사의 하이라이트를 빠르게 담은 쇼츠 스케치 영상</video:description>

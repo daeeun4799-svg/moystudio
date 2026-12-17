@@ -79,12 +79,6 @@ export const categories = [
         id: "5B-F_3o92oE",
         url: "https://youtu.be/5B-F_3o92oE",
       },
-      {
-        title: "축사 영상",
-        description: "행사나 기념식에 전하는 축사 영상",
-        id: "-j5yMrzFJfc",
-        url: "https://www.youtube.com/watch?v=-j5yMrzFJfc",
-      },
     ],
   },
   {

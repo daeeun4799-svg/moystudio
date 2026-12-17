@@ -37,6 +37,45 @@ export const categories = [
     ],
   },
   {
+    key: "government",
+    label: "지자체 영상",
+    heading: "지자체·공공기관 영상 포트폴리오",
+    description:
+      "지자체의 특성과 행정 목적을 이해하고,\n방향에 맞게 정리합니다.",
+    videos: [
+      {
+        title: "결과 보고서 영상",
+        description: "사업의 추진 과정과 성과를 영상으로 정리한 결과 보고 영상",
+        id: "9UaVH8mKXjM",
+        url: "https://www.youtube.com/watch?v=9UaVH8mKXjM",
+      },
+      {
+        title: "청소년 행사 스케치",
+        description: "청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상",
+        id: "ivadLUMhA-Q",
+        url: "https://www.youtube.com/watch?v=ivadLUMhA-Q",
+      },
+      {
+        title: "청소년 캠프 스케치",
+        description: "청소년 캠프의 활동과 참가자들의 모습을 담은 스케치 영상",
+        id: "T8WYVkdbbIw",
+        url: "https://youtu.be/T8WYVkdbbIw",
+      },
+      {
+        title: "사업 설명회",
+        description: "사업 내용을 한눈에 전달하도록 정리한 설명회 영상",
+        id: "0wE6woyyvS4",
+        url: "https://www.youtube.com/watch?v=0wE6woyyvS4",
+      },
+      {
+        title: "축사 영상",
+        description: "행사나 기념식에 전하는 축사 영상",
+        id: "-j5yMrzFJfc",
+        url: "https://www.youtube.com/watch?v=-j5yMrzFJfc",
+      },
+    ],
+  },
+  {
     key: "documentary",
     label: "다큐멘터리",
     heading: "다큐멘터리 영상 포트폴리오",
@@ -93,45 +132,6 @@ export const categories = [
         id: "-XLCogjkE-8",
         url: "https://youtube.com/shorts/-XLCogjkE-8",
         isShort: true,
-      },
-    ],
-  },
-  {
-    key: "government",
-    label: "지자체 영상",
-    heading: "지자체·공공기관 영상 포트폴리오",
-    description:
-      "지자체의 특성과 행정 목적을 이해하고,\n방향에 맞게 정리합니다.",
-    videos: [
-      {
-        title: "결과 보고서 영상",
-        description: "사업의 추진 과정과 성과를 영상으로 정리한 결과 보고 영상",
-        id: "9UaVH8mKXjM",
-        url: "https://www.youtube.com/watch?v=9UaVH8mKXjM",
-      },
-      {
-        title: "청소년 행사 스케치",
-        description: "청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상",
-        id: "ivadLUMhA-Q",
-        url: "https://www.youtube.com/watch?v=ivadLUMhA-Q",
-      },
-      {
-        title: "청소년 캠프 스케치",
-        description: "청소년 캠프의 활동과 참가자들의 모습을 담은 스케치 영상",
-        id: "T8WYVkdbbIw",
-        url: "https://youtu.be/T8WYVkdbbIw",
-      },
-      {
-        title: "사업 설명회",
-        description: "사업 내용을 한눈에 전달하도록 정리한 설명회 영상",
-        id: "0wE6woyyvS4",
-        url: "https://www.youtube.com/watch?v=0wE6woyyvS4",
-      },
-      {
-        title: "축사 영상",
-        description: "행사나 기념식에 전하는 축사 영상",
-        id: "-j5yMrzFJfc",
-        url: "https://www.youtube.com/watch?v=-j5yMrzFJfc",
       },
     ],
   },

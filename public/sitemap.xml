@@ -78,6 +78,12 @@
       <video:player_loc>https://www.youtube.com/embed/F4b9rMihZ1E</video:player_loc>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zpVlw49G8lE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>AT마드리드 워치파티 스케치 숏폼</video:title>
+      <video:description>AT마드리드 워치파티 현장의 열기를 빠른 호흡으로 담은 숏폼 스케치 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zpVlw49G8lE</video:player_loc>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/PRwa96EJdCE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>해외 바이럴 광고 (쇼츠)</video:title>
       <video:description>해외 시청자를 겨냥해 짧게 구성한 바이럴 광고 영상</video:description>

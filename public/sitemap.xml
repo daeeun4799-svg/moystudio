@@ -30,6 +30,12 @@
       <video:player_loc>https://www.youtube.com/embed/9UaVH8mKXjM</video:player_loc>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zyn1rmQRnkE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>모니터링 결과 인포그래픽 보고서 영상</video:title>
+      <video:description>1년간 조사한 모니터링 결과를 인포그래픽으로 수치화하고, 아나운서 캐릭터와 나레이션이 보고하듯 전달하는 지자체 보고서 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zyn1rmQRnkE</video:player_loc>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/ivadLUMhA-Q/hqdefault.jpg</video:thumbnail_loc>
       <video:title>청소년 행사 스케치</video:title>
       <video:description>청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상</video:description>

@@ -50,6 +50,13 @@ export const categories = [
         url: "https://www.youtube.com/watch?v=9UaVH8mKXjM",
       },
       {
+        title: "모니터링 결과 인포그래픽 보고서 영상",
+        description:
+          "1년간 조사한 모니터링 결과를 인포그래픽으로 수치화하고, 아나운서 캐릭터와 나레이션이 보고하듯 전달하는 지자체 보고서 영상",
+        id: "zyn1rmQRnkE",
+        url: "https://youtu.be/zyn1rmQRnkE",
+      },
+      {
         title: "청소년 행사 스케치",
         description: "청소년 행사의 현장 분위기와 참여 모습을 담은 스케치 영상",
         id: "ivadLUMhA-Q",

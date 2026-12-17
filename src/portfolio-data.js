@@ -80,6 +80,13 @@ export const categories = [
         id: "-j5yMrzFJfc",
         url: "https://www.youtube.com/watch?v=-j5yMrzFJfc",
       },
+      {
+        title: "지자체 연말 시상식 오프닝 영상",
+        description:
+          "경남 창원에서 열린 ACE 경진대회 시상식의 시작을 알리는 오프닝 영상",
+        id: "5B-F_3o92oE",
+        url: "https://youtu.be/5B-F_3o92oE",
+      },
     ],
   },
   {

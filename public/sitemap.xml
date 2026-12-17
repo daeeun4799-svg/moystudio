@@ -60,6 +60,12 @@
       <video:player_loc>https://www.youtube.com/embed/-j5yMrzFJfc</video:player_loc>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5B-F_3o92oE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>지자체 연말 시상식 오프닝 영상</video:title>
+      <video:description>경남 창원에서 열린 ACE 경진대회 시상식의 시작을 알리는 오프닝 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5B-F_3o92oE</video:player_loc>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Bva0orqLZlQ/hqdefault.jpg</video:thumbnail_loc>
       <video:title>스포츠 행사 스케치 (쇼츠)</video:title>
       <video:description>스포츠 행사의 하이라이트를 빠르게 담은 쇼츠 스케치 영상</video:description>

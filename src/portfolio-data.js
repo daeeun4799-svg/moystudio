@@ -24,8 +24,7 @@ export const categories = [
       },
       {
         title: "지자체 강연행사 스케치",
-        description:
-          "경남 창원에서 스타트업 대표들을 대상으로 열린 BRIDGE DAY 강연 행사의 현장을 담은 스케치 영상",
+        description: "경남 창원 스타트업 대표 대상 BRIDGE DAY 강연 현장",
         id: "WWZEWkboHY4",
         url: "https://youtu.be/WWZEWkboHY4",
       },
@@ -109,16 +108,14 @@ export const categories = [
       },
       {
         title: "PSG 워치파티 스케치 숏폼",
-        description:
-          "PSG의 SNS 계정 업로드용으로 제작한, 워치파티 현장을 빠른 호흡으로 담은 숏폼 스케치 영상",
+        description: "PSG SNS 업로드용으로 제작한 워치파티 숏폼 영상",
         id: "F4b9rMihZ1E",
         url: "https://youtube.com/shorts/F4b9rMihZ1E",
         isShort: true,
       },
       {
         title: "AT마드리드 워치파티 스케치 숏폼",
-        description:
-          "AT마드리드 워치파티 현장의 열기를 빠른 호흡으로 담은 숏폼 스케치 영상",
+        description: "AT마드리드 워치파티 현장을 담은 숏폼 스케치 영상",
         id: "zpVlw49G8lE",
         url: "https://youtube.com/shorts/zpVlw49G8lE",
         isShort: true,

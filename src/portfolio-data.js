@@ -23,10 +23,11 @@ export const categories = [
         url: "https://www.youtube.com/watch?v=MyGk0O7vXTg",
       },
       {
-        title: "AT마드리드 워치파티 스케치",
-        description: "현장의 생생함을 트렌디한 촬영과 편집으로 담은 스포츠 행사 스케치",
-        id: "6jA_p1YEHyw",
-        url: "https://youtu.be/6jA_p1YEHyw",
+        title: "지자체 강연행사 스케치",
+        description:
+          "경남 창원에서 스타트업 대표들을 대상으로 열린 BRIDGE DAY 강연 행사의 현장을 담은 스케치 영상",
+        id: "WWZEWkboHY4",
+        url: "https://youtu.be/WWZEWkboHY4",
       },
       {
         title: "HOKA 팝업스토어 스케치",
@@ -41,11 +42,10 @@ export const categories = [
         url: "https://youtu.be/DQaSyKsdwAQ",
       },
       {
-        title: "지자체 강연행사 스케치",
-        description:
-          "경남 창원에서 스타트업 대표들을 대상으로 열린 BRIDGE DAY 강연 행사의 현장을 담은 스케치 영상",
-        id: "WWZEWkboHY4",
-        url: "https://youtu.be/WWZEWkboHY4",
+        title: "AT마드리드 워치파티 스케치",
+        description: "현장의 생생함을 트렌디한 촬영과 편집으로 담은 스포츠 행사 스케치",
+        id: "6jA_p1YEHyw",
+        url: "https://youtu.be/6jA_p1YEHyw",
       },
     ],
   },

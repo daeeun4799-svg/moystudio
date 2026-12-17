@@ -102,6 +102,14 @@ export const categories = [
         isShort: true,
       },
       {
+        title: "PSG 워치파티 스케치 숏폼",
+        description:
+          "PSG의 SNS 계정 업로드용으로 제작한, 워치파티 현장을 빠른 호흡으로 담은 숏폼 스케치 영상",
+        id: "z9iNh-SBCbY",
+        url: "https://youtu.be/z9iNh-SBCbY",
+        isShort: true,
+      },
+      {
         title: "해외 바이럴 광고 (쇼츠)",
         description: "해외 시청자를 겨냥해 짧게 구성한 바이럴 광고 영상",
         id: "PRwa96EJdCE",

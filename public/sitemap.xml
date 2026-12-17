@@ -72,6 +72,12 @@
       <video:player_loc>https://www.youtube.com/embed/Bva0orqLZlQ</video:player_loc>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/z9iNh-SBCbY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>PSG 워치파티 스케치 숏폼</video:title>
+      <video:description>PSG의 SNS 계정 업로드용으로 제작한, 워치파티 현장을 빠른 호흡으로 담은 숏폼 스케치 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/z9iNh-SBCbY</video:player_loc>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/PRwa96EJdCE/hqdefault.jpg</video:thumbnail_loc>
       <video:title>해외 바이럴 광고 (쇼츠)</video:title>
       <video:description>해외 시청자를 겨냥해 짧게 구성한 바이럴 광고 영상</video:description>

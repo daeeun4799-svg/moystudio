@@ -23,9 +23,8 @@ export const categories = [
         url: "https://www.youtube.com/watch?v=MyGk0O7vXTg",
       },
       {
-        title: "마드리드 더비 워치파티 스케치",
-        description:
-          "아틀레티코 마드리드의 의뢰로 제작한 마드리드 더비 워치파티 영상. 현장의 생생함을 트렌디한 촬영과 편집으로 담은 스포츠 행사 스케치",
+        title: "AT마드리드 워치파티 스케치",
+        description: "현장의 생생함을 트렌디한 촬영과 편집으로 담은 스포츠 행사 스케치",
         id: "6jA_p1YEHyw",
         url: "https://youtu.be/6jA_p1YEHyw",
       },

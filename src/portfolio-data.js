@@ -50,13 +50,7 @@ export const categories = [
       "지자체의 특성과 행정 목적을 이해하고,\n방향에 맞게 정리합니다.",
     videos: [
       {
-        title: "결과 보고서 영상",
-        description: "사업의 추진 과정과 성과를 영상으로 정리한 결과 보고 영상",
-        id: "9UaVH8mKXjM",
-        url: "https://www.youtube.com/watch?v=9UaVH8mKXjM",
-      },
-      {
-        title: "모니터링 결과 인포그래픽 보고서 영상",
+        title: "인포그래픽 결과 보고서 영상",
         description:
           "1년간 조사한 모니터링 결과를 인포그래픽으로 수치화하고, 아나운서 캐릭터와 나레이션이 보고하듯 전달하는 지자체 보고서 영상",
         id: "zyn1rmQRnkE",

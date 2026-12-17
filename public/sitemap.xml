@@ -30,14 +30,8 @@
       <video:player_loc>https://www.youtube.com/embed/DQaSyKsdwAQ</video:player_loc>
     </video:video>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/9UaVH8mKXjM/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>결과 보고서 영상</video:title>
-      <video:description>사업의 추진 과정과 성과를 영상으로 정리한 결과 보고 영상</video:description>
-      <video:player_loc>https://www.youtube.com/embed/9UaVH8mKXjM</video:player_loc>
-    </video:video>
-    <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/zyn1rmQRnkE/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>모니터링 결과 인포그래픽 보고서 영상</video:title>
+      <video:title>인포그래픽 결과 보고서 영상</video:title>
       <video:description>1년간 조사한 모니터링 결과를 인포그래픽으로 수치화하고, 아나운서 캐릭터와 나레이션이 보고하듯 전달하는 지자체 보고서 영상</video:description>
       <video:player_loc>https://www.youtube.com/embed/zyn1rmQRnkE</video:player_loc>
     </video:video>

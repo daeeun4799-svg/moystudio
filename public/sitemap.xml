@@ -155,5 +155,11 @@
       <video:description>간단한 인터뷰를 쇼츠 형식으로 만든 영상</video:description>
       <video:player_loc>https://www.youtube.com/embed/QqcdJcOrbXA</video:player_loc>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/nKTwtH3E4gQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>워치파티 경품 당첨자 인터뷰 숏폼</video:title>
+      <video:description>워치파티 경품 당첨자들의 생생한 현장 인터뷰 숏폼</video:description>
+      <video:player_loc>https://www.youtube.com/embed/nKTwtH3E4gQ</video:player_loc>
+    </video:video>
   </url>
 </urlset>

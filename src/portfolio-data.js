@@ -217,6 +217,13 @@ export const categories = [
         url: "https://youtube.com/shorts/QqcdJcOrbXA",
         isShort: true,
       },
+      {
+        title: "워치파티 경품 당첨자 인터뷰 숏폼",
+        description: "워치파티 경품 당첨자들의 생생한 현장 인터뷰 숏폼",
+        id: "nKTwtH3E4gQ",
+        url: "https://youtube.com/shorts/nKTwtH3E4gQ",
+        isShort: true,
+      },
     ],
   },
 ];

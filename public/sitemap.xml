@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.moystudio.kr/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
@@ -76,6 +76,12 @@
       <video:title>AT마드리드 워치파티 스케치 숏폼</video:title>
       <video:description>AT마드리드 워치파티 현장을 담은 숏폼 스케치 영상</video:description>
       <video:player_loc>https://www.youtube.com/embed/zpVlw49G8lE</video:player_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/eSfbm-VjkRA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>아틀레티코 마드리드 워치파티 숏폼</video:title>
+      <video:description>워치파티의 열기를 빠르게 담은 숏폼 영상</video:description>
+      <video:player_loc>https://www.youtube.com/embed/eSfbm-VjkRA</video:player_loc>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/PRwa96EJdCE/hqdefault.jpg</video:thumbnail_loc>

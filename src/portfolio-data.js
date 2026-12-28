@@ -109,6 +109,13 @@ export const categories = [
         isShort: true,
       },
       {
+        title: "아틀레티코 마드리드 워치파티 숏폼",
+        description: "워치파티의 열기를 빠르게 담은 숏폼 영상",
+        id: "eSfbm-VjkRA",
+        url: "https://youtube.com/shorts/eSfbm-VjkRA",
+        isShort: true,
+      },
+      {
         title: "해외 바이럴 광고 (쇼츠)",
         description: "해외 시청자를 겨냥해 짧게 구성한 바이럴 광고 영상",
         id: "PRwa96EJdCE",
